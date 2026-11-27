@@ -1,0 +1,16 @@
+{
+	"name": "adf-rg-retail",
+	"properties": {
+		"trustModeClaimForMi": {
+			"value": "Disabled",
+			"editable": true,
+			"isExplicitlySet": false
+		}
+	},
+	"location": "centralindia",
+	"identity": {
+		"type": "SystemAssigned",
+		"principalId": "d95fbfe8-dca5-462b-858c-d2417e19e934",
+		"tenantId": "4930b220-b816-418a-9ee5-c7cff6fef0cf"
+	}
+}
